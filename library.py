@@ -23,7 +23,12 @@ class Library:
         "return_date",
     ]
 
-    def __init__(self, data_dir: str | Path | None = None, loan_limit: int = 3, loan_days: int = 14, fine_rate: float = 1.0) -> None:
+    def __init__(self, 
+                 data_dir: str | Path | None = None,
+                 loan_limit: int = 3, 
+                 loan_days: int = 14, 
+                 fine_rate: float = 1.0
+                ) -> None:
         """Initialize an empty library.
 
         Args:
@@ -397,7 +402,15 @@ class Library:
         raise ValueError(f"Book with ISBN {isbn} was not found.")
 
     def _find_member_by_id(self, member_id: str) -> Member:
-        """Find a member by identifier."""
+        """Find a member by identifier.
+        Args:
+            member_id: The member identifier.
+
+        Returns:
+            The matching member.
+
+        Raises:
+            ValueError: If the ID is empty or no member matches."""
         if not isinstance(member_id, str) or not member_id.strip():
             raise ValueError("Member ID must not be empty.")
         for member in self.members:
