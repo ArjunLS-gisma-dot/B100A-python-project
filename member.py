@@ -70,7 +70,7 @@ class Member:
             payment = float(amount)
         except (TypeError, ValueError) as error:
             raise ValueError("Payment amount must be positive.") from error
-        if payment <= 0:
+        if math.isnan(payment) or payment <= 0:
             raise ValueError("Payment amount must be positive.")
         if payment > self.fines:
             raise ValueError("Payment exceeds the outstanding fine balance.")
