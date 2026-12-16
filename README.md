@@ -27,6 +27,57 @@ python main.py
 
 Use the numbered menu to perform library operations. Select `0` to exit.
 
+## Example session
+
+The session below uses the sample records in `data/`. The menu is printed again after every action, but it is shown only once here to keep the example short. Dates depend on the day you run it, and this session was run on 2026-12-16.
+
+```text
+$ python main.py
+
+Library System
+1. Add book
+2. Remove book
+3. List books
+4. Register member
+5. Search books
+6. Borrow book
+7. Return book
+8. View overdue loans
+9. View member loans
+10. Pay fines
+0. Exit
+Choose an option: 3
+ISBN           Title               Author           Year  Status
+-----------------------------------------------------------------
+9780000000011  Pride and Prejudice  Jane Austen      1813  on loan
+9780000000028  Frankenstein         Mary Shelley     1818  available
+9780000000035  Dracula              Bram Stoker      1897  on loan
+9780000000042  Moby Dick            Herman Melville  1851  available
+9780000000059  Emma                 Jane Austen      1815  available
+9780000000066  Great Expectations   Charles Dickens  1861  available
+
+Choose an option: 8
+1 | 9780000000011 | M001 | borrowed 2026-11-01 | due 2026-11-15
+
+Choose an option: 9
+Member ID: M003
+3 | 9780000000028 | M003 | borrowed 2026-10-01 | returned 2026-10-20
+Outstanding fines: 5.00
+
+Choose an option: 10
+Member ID: M003
+Payment amount: 5
+Payment recorded.
+
+Choose an option: 10
+Member ID: M003
+Payment amount: nan
+Error: Payment amount must be positive.
+
+Choose an option: 0
+Goodbye.
+```
+
 ## Data files
 
 The application uses these files in the `data/` directory:
