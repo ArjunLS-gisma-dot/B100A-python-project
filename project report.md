@@ -93,6 +93,14 @@ Examples of prevented errors include:
 5. Improve reporting with summaries of catalogue size, active loans, overdue loans, and collected fines.
 6. Add a graphical or web-based user interface.
 
-## 10. Conclusion
+## 10. Reflection
+
+The hardest part of this project was handling bad input. I first checked only for obvious problems such as empty values or negative numbers. Then I found that `nan` slipped through those checks, which taught me that valid-looking input can still break a program, and that I need to test unusual values on purpose.
+
+I also learned from repeated code. The same member search appeared in two functions in `main.py`. Moving it into one public method in `Library` made the code shorter and means a future fix only has to be made once. I also learned that a method starting with `_` is meant for internal use, so `main.py` should not call it.
+
+Some things are still unfinished. The email check only tests for an `@` and a dot, so it accepts some invalid addresses. There are no automated tests yet. If I continued, I would add unit tests with `unittest` and a stronger email check once I have learned regular expressions.
+
+## 11. Conclusion
 
 The project provides a clear and maintainable foundation for a small library system. Its model classes isolate domain rules, the `Library` class centralizes operations and persistence, and the command-line interface keeps the application easy to run without external dependencies.
