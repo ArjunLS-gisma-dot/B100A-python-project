@@ -1,1 +1,7 @@
 isbn,title,author,year,is_available
+9780000000011,Pride and Prejudice,Jane Austen,1813,False
+9780000000028,Frankenstein,Mary Shelley,1818,True
+9780000000035,Dracula,Bram Stoker,1897,False
+9780000000042,Moby Dick,Herman Melville,1851,True
+9780000000059,Emma,Jane Austen,1815,True
+9780000000066,Great Expectations,Charles Dickens,1861,True
