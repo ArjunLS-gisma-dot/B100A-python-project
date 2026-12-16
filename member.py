@@ -1,10 +1,17 @@
 """Define the library member model."""
 
+import math
 
 class Member:
     """Represent one registered library member."""
 
-    def __init__(self, member_id: str, name: str, email: str, fines: float = 0.0) -> None:
+    def __init__(
+        self, 
+        member_id: str, 
+        name: str, 
+        email: str, 
+        fines: float = 0.0
+    ) -> None:
         """Initialize a member.
 
         Args:
@@ -28,7 +35,7 @@ class Member:
             fine_balance = float(fines)
         except (TypeError, ValueError) as error:
             raise ValueError("Fines must be a number.") from error
-        if fine_balance < 0:
+        if math.isnan(fine_balance) or fine_balance < 0:
             raise ValueError("Fines cannot be negative.")
 
         self.member_id = member_id.strip()
@@ -51,7 +58,7 @@ class Member:
             fine_amount = float(amount)
         except (TypeError, ValueError) as error:
             raise ValueError("Fine amount must be positive.") from error
-        if fine_amount <= 0:
+        if math.isnan(fine_amount) or fine_amount <= 0:
             raise ValueError("Fine amount must be positive.")
         self.fines += fine_amount
 
