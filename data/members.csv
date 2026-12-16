@@ -1,1 +1,5 @@
 member_id,name,email,fines
+M001,Ann Lee,ann.lee@example.com,0.0
+M002,Ben Carter,ben.carter@example.com,0.0
+M003,Chloe Martin,chloe.martin@example.com,5.0
+M004,David Singh,david.singh@example.com,0.0
