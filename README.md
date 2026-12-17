@@ -29,7 +29,7 @@ Use the numbered menu to perform library operations. Select `0` to exit.
 
 ## Example session
 
-The session below uses the sample records in `data/`. The menu is printed again after every action, but it is shown only once here to keep the example short. Dates depend on the day you run it, and this session was run on 2026-12-16.
+The session below uses the sample records in `data/`. The menu is printed again after every action, but it is shown only once here to keep the example short. Dates depend on the day you run it, and this session was run on 2026-12-13.
 
 ```text
 $ python main.py
