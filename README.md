@@ -113,3 +113,12 @@ These values are configured in `Library` and can be changed when creating a `Lib
 ## Notes
 
 The application is designed as a simple local, single-user system. It does not include authentication, a graphical interface, a database server, or automated tests yet.
+
+## References and acknowledgements
+
+- Das, U., Lawson, A., Mayfield, C. and Norouzi, N. (2024) *Introduction to Python Programming*. OpenStax.
+- Python Software Foundation (n.d.) *The Python Standard Library: csv, datetime, pathlib, math*. Available at: https://docs.python.org/3/library/.
+- van Rossum, G., Warsaw, B. and Coghlan, N. (2001) *PEP 8 - Style Guide for Python Code*. Available at: https://peps.python.org/pep-0008/.
+- Goodger, D. and van Rossum, G. (2001) *PEP 257 - Docstring Conventions*. Available at: https://peps.python.org/pep-0257/.
+
+The design and code are my own work. The sources above were used for reference only.
